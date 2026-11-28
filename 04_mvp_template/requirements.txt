@@ -1,0 +1,19 @@
+# Core data handling
+pandas
+duckdb
+
+# Modeling
+scikit-learn
+
+# Optional visualization and app interfaces — uncomment what the project uses
+# matplotlib
+# seaborn
+# streamlit
+# gradio
+# fastapi
+# uvicorn
+
+# Optional AI tooling — uncomment only when needed
+# torch
+# transformers
+# datasets
