@@ -221,3 +221,49 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets and exported reports (keep large or licensed data out of Git)
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.xlsx
+*.xls
+*.xlsm
+*.jsonl
+*.ndjson
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives and media
+*.zip
+*.tar
+*.gz
+*.7z
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+*.mov
+*.webm
+*.pdf
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.safetensors
+*.ckpt
+*.model
+
+# Local environment and credentials
+.env.*
+!.env.example
+*.pem
+*.key
